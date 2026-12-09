@@ -1,20 +1,20 @@
 {
-  "name": "pycoingecko",
-  "package": "pycoingecko",
-  "version": "1.0.0",
-  "title": "مكتبة pycoingecko — مكتبة pycoingecko للغة APL للغة APL",
-  "description": "مكتبة pycoingecko للغة APL. كلمات عربية للغة APL تلف حزمة pycoingecko.",
-  "entry": "pycoingecko_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pycoingecko"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pycoingecko"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pycoingecko"
+ "name": "pycoingecko",
+ "package": "pycoingecko",
+ "version": "1.0.0",
+ "title": "مكتبة pycoingecko للغة APL",
+ "description": "مكتبة pycoingecko للغة APL. كلمات عربية للغة APL تلف حزمة pycoingecko.",
+ "entry": "pycoingecko_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pycoingecko"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pycoingecko"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pycoingecko"
 }
